@@ -6,6 +6,10 @@
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/teamblue65/LOGO/master/SBT.png" tvg-id="0" group-title="TV",SBT
 http://tvsd2.zoeweb.tv:1935/tvsd2/smil:tvsd2.smil/chunklist_w624504744_b396000.m3u8
 
+
+#EXTINF:-1 tvg-id="Sbt.br" tvg-name="SBT SD" tvg-logo="https://logodownload.org/wp-content/uploads/2013/12/sbt-logo-2.png" group-title="TV",SBT HD
+http://evpp.mm.uol.com.br/ne10/ne10.smil/chunklist_w902022027_b216000_sleng.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgur.com/sgImkpU.jpg" group-title="TV",- REDETV
 http://evpp.mm.uol.com.br:1935/redetv1/redetv1/live.m3u8?FORMIGAtv
 
